@@ -1,16 +1,30 @@
-# React + Vite
+# Cloud Nine ☁️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Cloud Nine is a React-based weather application that provides real-time weather information for cities around the world. Users can search for any city and instantly view current weather conditions through a clean, responsive, and user-friendly interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search weather by city name
+- Real-time weather updates
+- Displays temperature, humidity, and weather conditions
+- Clean card-based weather display
+- Responsive user interface
+- Error handling for invalid city names
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript (ES6+)
+- Material UI
+- OpenWeatherMap API
+- Vite
+- CSS
+  
+## What I Learned
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Building reusable React components
+- Managing state using React Hooks
+- Integrating third-party APIs
+- Handling asynchronous operations
+- Error handling and user feedback
+- Working with environment variables
