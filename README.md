@@ -1,6 +1,11 @@
-# Cloud Nine ☁️
+# Cloud Nine 
 
 Cloud Nine is a React-based weather application that provides real-time weather information for cities around the world. Users can search for any city and instantly view current weather conditions through a clean, responsive, and user-friendly interface.
+
+
+## Live Demo
+
+🚀[Try Cloud Nine Live](https://cloud-nine-three.vercel.app/)
 
 ## Features
 
@@ -11,6 +16,7 @@ Cloud Nine is a React-based weather application that provides real-time weather 
 - Responsive user interface
 - Error handling for invalid city names
 
+
 ## Tech Stack
 
 - React
@@ -19,6 +25,7 @@ Cloud Nine is a React-based weather application that provides real-time weather 
 - OpenWeatherMap API
 - Vite
 - CSS
+
   
 ## What I Learned
 
